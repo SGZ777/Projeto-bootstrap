@@ -1,0 +1,168 @@
+body {
+  width: 100%;
+  height: 100%;
+  font-family: tahoma;
+}
+
+header {
+  background-color: #0b0050;
+  width: 100%;
+  height: 100px;
+  justify-self: center;
+}
+
+.cent-button {
+  margin-top: 2rem;
+  border-radius: 5vw;
+  border: none;
+  border-radius: 5rem;
+  text-align: center;
+}
+
+.banner h1 {
+  margin: auto;
+  font-size: 60px;
+  margin-top: 50px;
+  justify-self: center;
+  color: rgb(51, 131, 19);
+  background-color: rgb(255, 255, 13);
+}
+
+.txt-1 {
+  width: 80vw;
+  font-size: 35px;
+  margin-top: 50px;
+  margin-left: 50px;
+  margin-right: 50px;
+  justify-self: center;
+}
+
+.logo-header img {
+  width: 400px;
+}
+
+.footer {
+  background-color: #0b0050;
+  color: white;
+  text-align: center;
+  padding: 30px 15px; 
+  margin-top: 50px;   
+}
+
+.alinhar-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 15px;   
+}
+
+.alinhar-icons img {
+  height: 42px;
+  width: auto;            
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.alinhar-icons img:hover {
+  transform: scale(1.1);  
+}
+
+.copyright {
+  font-size: 15px;
+  margin: 0;             
+}
+
+.alinhar-logo {
+  justify-self: center;
+  margin-top: 10px;
+}
+.ajuda{
+text-decoration: none;
+color: aqua;
+}
+
+/* pagina 2 */
+.promo {
+  margin-top: 30px;
+  height: 350px;
+  cursor: pointer;
+}
+
+.card {
+  border: none;
+  justify-self: center;
+  cursor: pointer;
+}
+
+.r1 {
+  margin-top: 5%;
+  justify-self: center;
+  gap: 22px;
+}
+
+.r2 {
+  margin-top: 5%;
+  justify-self: center;
+  gap: 22px;
+}
+.promo {
+  width: 100%;
+  height: auto;
+  max-height: 400px; 
+  object-fit: cover;   
+}
+.footer1{
+   background-color: #0b0050;
+  color: white;
+  text-align: center;
+  padding: 30px 15px; 
+  margin-top: 118px;   
+}
+/* SUPORTE */
+.faixa-suporte{
+  background-color: black;
+  color: white;
+ text-align: center;
+ justify-self: center;
+ width: 100%;
+ height: 15%;
+ margin-top: 30px;
+ font-size: 28px;
+}
+
+.container-suporte {
+  width: 90%;       
+  max-width: 600px;     
+  margin: 50px auto;    
+  padding: 30px;         
+  border: 2px solid black; 
+  border-radius: 10px;
+  background-color: #f1f1f1; 
+  text-align: center;      
+}
+
+.container-suporte .row {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;   
+  gap: 20px;              
+}
+
+.container-suporte .col {
+  width: 100%;           
+}
+
+.container-suporte img {
+  max-width: 100px;    
+  height: auto;
+  margin-bottom: 10px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container-suporte p, .container-suporte b {
+  margin: 5px 0;
+  font-size: 18px; 
+}
